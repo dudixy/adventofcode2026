@@ -1,11 +1,13 @@
 import copy
 
-filename = "1_input_test.txt"
+filename = "1_input.txt"
 with open(filename) as file:
     IDs_all = [int(line.rstrip()) for line in file]
 
 IDs = set(IDs_all)
 # print(IDs)
+
+print(f"{len(IDs)} IDs in {len(IDs_all)} entries")
 
 counts = {id: 0 for id in IDs}
 for id in IDs_all:
