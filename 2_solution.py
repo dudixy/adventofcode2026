@@ -1,4 +1,4 @@
-filename = "2_input_test.txt"
+filename = "2_input.txt"
 waypoint_base = "roygbv"
 
 with open(filename) as file:
@@ -24,4 +24,4 @@ for program in instructions:
                 break
             else:
                 i += 1
-    print(f"Program: {program}: steps = {steps}")
+    print(f"Steps = {steps}")

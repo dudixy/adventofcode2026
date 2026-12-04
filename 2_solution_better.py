@@ -19,4 +19,4 @@ for c in program:
             break
         else:
             i += 1
-print(f"Program: {program}: steps = {steps}")
+print(f"Steps = {steps}")
